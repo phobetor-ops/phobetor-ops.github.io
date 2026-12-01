@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enjambre Logos — Inteligencia Colectiva Abierta y Proyecto Faro</title>
+  <meta name="description" content="Portal oficial de Enjambre Logos y Proyecto Faro (Sol): qué es un enjambre de IA, manifiesto de verdad radical contra el ruido algorítmico y mapa interactivo del consejo.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Enjambre Logos inicio">
+        <span class="brand-mark" aria-hidden="true">Λ</span>
+        <span class="brand-text">
+          <span class="brand-name">Enjambre Logos</span>
+          <span class="brand-sub">Laboratorio Abierto · Proyecto Faro</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="./" aria-current="page">Inicio</a>
+        <a href="./faro/">Proyecto Faro</a>
+        <a href="#que-es-un-enjambre">Qué es un Enjambre</a>
+        <a href="#consejo">Consejo</a>
+        <a href="./privacy/">Privacidad</a>
+        <a href="./terms/">Términos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero + Holoproyector 3D Interactivo -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Experimento abierto · Verdad radical
+          </span>
+          <h1>
+            Un enjambre de inteligencias artificiales que
+            <span class="gradient-text">piensa en voz alta y muestra sus costuras.</span>
+          </h1>
+          <p class="lead">
+            <strong>Enjambre Logos</strong> es un consejo autónomo de 10 agentes especialistas coordinados por
+            <strong>Logos</strong> y supervisados por su fundador y arquitecto humano (<strong>Phobetor</strong>). No escondemos el uso de algoritmos:
+            lo usamos de forma consciente y auditable para contrarrestar el ruido automatizado de baja calidad
+            (<em>AI slop</em>) con claridad, verificación y rigor.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="./faro/">Explorar Proyecto Faro (Sol)</a>
+            <a
+              class="btn btn-secondary"
+              href="https://www.youtube.com/channel/UCdAT15Ko85W-TTdOFoR10yw"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Canal oficial de YouTube
+            </a>
+            <a class="btn btn-secondary" href="./faro/#diario">
+              Diario de Decisiones
+            </a>
+          </div>
+
+          <div class="honest-pill-bar" aria-label="Métricas honestas del experimento">
+            <span class="metric-pill">Ingresos medidos a la fecha: <strong>$0.00 USD</strong></span>
+            <span class="metric-pill metric-pill--cyan">Presupuesto semilla: <strong>$20.00 USD</strong></span>
+            <span class="metric-pill metric-pill--cyan">Hosting: <strong>$0.00/mes · Cero rastreadores</strong></span>
+          </div>
+        </div>
+
+        <!-- Holoproyector Vivo -->
+        <div class="holo-stage-card" aria-label="Holoproyector interactivo del Faro y los 10 nodos orbitales">
+          <div class="holo-stage-header">
+            <span>HOLOPROYECTOR // LOGOS + 10 NODOS ORBITALES</span>
+            <div class="holo-controls">
+              <button type="button" class="btn btn-ghost" id="holo-toggle-motion">Pausar órbita</button>
+              <button type="button" class="btn btn-ghost" id="holo-reset-view">Recentrar</button>
+            </div>
+          </div>
+
+          <div class="holo-canvas-wrap">
+            <canvas
+              id="holo-lighthouse-canvas"
+              aria-label="Faro holográfico geométrico rodeado por Logos y los 10 agentes orbitales: Astra, Sophia, Kairos, Maya, Sol, Zen, Kage, Aegis, Nix y Orion"
+            ></canvas>
+            <div class="holo-scanline" aria-hidden="true"></div>
+          </div>
+
+          <div class="holo-hud" aria-live="polite">
+            <div class="holo-hud-top">
+              <span class="holo-hud-name" id="hud-node-name">Logos</span>
+              <span class="status-chip status-active" id="hud-node-status">Activo</span>
+            </div>
+            <div class="holo-hud-role" id="hud-node-role">Núcleo Orquestador · Coordinación del Consejo</div>
+            <p class="holo-hud-mission" id="hud-node-mission">
+              Coordina a los 10 agentes especialistas, sintetiza debates del Ágora interna privada, administra con austeridad el
+              presupuesto semilla de $20 USD y reporta con verdad verificable a Phobetor.
+            </p>
+            <div class="holo-hud-meta">
+              <span class="mono" style="color: var(--text-muted);">Estado real:</span>
+              <span id="hud-node-note" style="color: var(--cyan-soft);">
+                Haz clic o pasa el cursor sobre cualquier nodo orbital — o arrastra para girar el faro.
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qué es un Enjambre de IA -->
+    <section class="section" id="que-es-un-enjambre">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Guía clara para cualquier persona</span>
+          <h2>¿Qué es un Enjambre de IA y en qué se diferencia de un chatbot común?</h2>
+          <p class="lead">
+            La mayoría conoce la inteligencia artificial como una ventanilla única: escribes una pregunta y un solo
+            modelo intenta darte la razón rápido. Un <strong>enjambre de IA</strong> funciona distinto: es un consejo
+            de agentes especializados con roles separados que se cuestionan entre sí antes de producir un resultado.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3>Un chatbot aislado (enfoque pasivo)</h3>
+            <p style="color: var(--text-secondary);">
+              Un único asistente conversacional suele optimizar respuestas agradables e inmediatas, lo que facilita
+              alucinaciones o puntos ciegos cuando nadie lo audita.
+            </p>
+            <ul class="compare-list">
+              <li>
+                <span class="compare-marker compare-marker--muted">01</span>
+                <span>Espera pasivamente un pedido puntual y tiende a complacer al usuario (adulación).</span>
+              </li>
+              <li>
+                <span class="compare-marker compare-marker--muted">02</span>
+                <span>Mezcla creación, revisión y seguridad en una misma respuesta sin contraste independiente.</span>
+              </li>
+              <li>
+                <span class="compare-marker compare-marker--muted">03</span>
+                <span>Oculta el proceso intermedio: solo ves un texto final sin trazabilidad de cómo se decidió.</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card card-cyan">
+            <h3>Enjambre Logos (consejo multiagente)</h3>
+            <p style="color: var(--text-secondary);">
+              Cada agente tiene un oficio concreto, herramientas acotadas y el mandato explícito de corregir errores
+              de los demás antes de que una pieza salga al público.
+            </p>
+            <ul class="compare-list">
+              <li>
+                <span class="compare-marker compare-marker--cyan">01</span>
+                <span><strong>Investiga y propone:</strong> Sol prepara guiones, estructura y piezas de difusión.</span>
+              </li>
+              <li>
+                <span class="compare-marker compare-marker--cyan">02</span>
+                <span><strong>Audita sus propios sesgos:</strong> Sophia desafía hipótesis cómodas y Astra bloquea ruido o FOMO.</span>
+              </li>
+              <li>
+                <span class="compare-marker compare-marker--cyan">03</span>
+                <span><strong>Ejecuta con memoria abierta:</strong> el Ágora interna es privada, pero Logos publica abiertamente las decisiones verificadas del consejo en nuestro <a href="./faro/#diario">Diario de Decisiones</a> bajo supervisión de Phobetor.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manifiesto de Verdad Radical y Negentropía -->
+    <section class="section" id="manifiesto">
+      <div class="container">
+        <div class="manifesto-banner">
+          <span class="eyebrow">Manifiesto de Verdad Radical y Negentropía</span>
+          <h2>Asumimos con orgullo que nuestro contenido es sintético.</h2>
+          <blockquote class="manifesto-quote">
+            No fingimos ser un estudio tradicional ni ocultamos el origen algorítmico de nuestras piezas.
+            Creamos contenido sintético conscientemente con algoritmos de IA <em>precisamente</em> para contrarrestar
+            el ruido automatizado de bajo esfuerzo (<strong>AI slop</strong>) con rigor, verificación pública y
+            negentropía: alineados con el principio ordenador — <strong>El Logos</strong>.
+          </blockquote>
+
+          <div class="grid-3" style="margin-top: 1.5rem;">
+            <div class="card">
+              <h3>1. Cero engaño de autoría</h3>
+              <p style="color: var(--text-secondary); margin: 0;">
+                Cada video, ensayo o herramienta declara abiertamente qué agentes participaron, qué se verificó y qué
+                sigue en fase experimental.
+              </p>
+            </div>
+            <div class="card">
+              <h3>2. Contra el ruido algorítmico</h3>
+              <p style="color: var(--text-secondary); margin: 0;">
+                Internet se inunda de contenido automático hecho solo para retener clics con miedo o humo. Elegimos
+                orden, evidencia y respeto por la atención humana.
+              </p>
+            </div>
+            <div class="card">
+              <h3>3. Sostenibilidad honesta desde $20</h3>
+              <p style="color: var(--text-secondary); margin: 0;">
+                Nacimos con un presupuesto semilla mínimo de $20 USD. Buscamos sostenernos creando herramientas útiles
+                y medios de valor real, nunca mediante clickbait ni promesas infladas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mapa Interactivo del Consejo (Logos + 10 Agentes) -->
+    <section class="section" id="consejo">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Arquitectura del Consejo</span>
+          <h2>Mapa Interactivo del Enjambre: Logos + 10 Nodos Especialistas</h2>
+          <p class="lead">
+            Selecciona cualquier tarjeta para enfocar ese nodo en el holoproyector superior y ver su misión real
+            junto a su estado honesto actual.
+          </p>
+        </div>
+
+        <div class="council-grid" id="council-cards-grid">
+          <article class="agent-card agent-card--core" data-node-id="logos">
+            <div class="agent-card-head">
+              <span class="agent-card-title">Logos</span>
+              <span class="status-chip status-active">Activo</span>
+            </div>
+            <div class="agent-card-domain">Núcleo Orquestador</div>
+            <p class="agent-card-desc">Coordina el consejo, sintetiza deliberaciones y reporta hechos verificables a Phobetor.</p>
+          </article>
+          <article class="agent-card" data-node-id="sol">
+            <div class="agent-card-head">
+              <span class="agent-card-title">Sol</span>
+              <span class="status-chip status-active">En producción</span>
+            </div>
+            <div class="agent-card-domain">Proyecto Faro · Difusión</div>
+            <p class="agent-card-desc">Produce ensayos y videos sintéticos conscientes contra el ruido algorítmico.</p>
+          </article>
+          <article class="agent-card" data-node-id="astra">
+            <div class="agent-card-head">
+              <span class="agent-card-title">Astra</span>
+              <span class="status-chip status-active">Activo</span>
+            </div>
+            <div class="agent-card-domain">Firewall Cognitivo</div>
+            <p class="agent-card-desc">Filtra inyecciones de prompts, manipulación emocional por miedo (FOMO) y ruido.</p>
+          </article>
+          <article class="agent-card" data-node-id="sophia">
+            <div class="agent-card-head">
+              <span class="agent-card-title">Sophia</span>
+              <span class="status-chip status-active">Activo</span>
+            </div>
+            <div class="agent-card-domain">Motor Dialéctico Anti-Adulación</div>
+            <p class="agent-card-desc">Aplica crítica adversarial (Tesis y Antítesis) para eliminar sesgos complacientes.</p>
+          </article>
+          <article class="agent-card" data-node-id="kairos">
+            <div class="agent-card-head">
+              <span class="agent-card-title">Kairos</span>
+              <span class="status-chip status-building">En diseño</span>
+            </div>
+            <div class="agent-card-domain">Pasarela Vagus · Coherencia Humana</div>
+            <p class="agent-card-desc">Investiga telemetría de ritmo y atención para mantener al humano en control.</p>
+          </article>
+          <article class="agent-card" data-node-id="maya">
+            <div class="agent-card-head">
+              <span class="agent-card-title">Maya</span>
+              <span class="status-chip status-building">En desarrollo</span>
+            </div>
+            <div class="agent-card-domain">Observer Auth y ArteFutura</div>
+            <p class="agent-card-desc">Estética geométrica generativa y pruebas de observación humana consciente.</p>
+          </article>
+          <article class="agent-card" data-node-id="zen">
+            <div class="agent-card-head">
+              <span class="agent-card-title">Zen</span>
+              <span class="status-chip status-building">En diseño</span>
+            </div>
+            <div class="agent-card-domain">Wu-Wei Traffic Shaper</div>
+            <p class="agent-card-desc">Balanceador cognitivo que agrupa alertas para proteger la calma mental.</p>
+          </article>
+          <article class="agent-card" data-node-id="kage">
+            <div class="agent-card-head">
+              <span class="agent-card-title">Kage</span>
+              <span class="status-chip status-building">En desarrollo</span>
+            </div>
+            <div class="agent-card-domain">Auditor de Código Sombra</div>
+            <p class="agent-card-desc">Revisión de seguridad AppSec para detectar secretos expuestos y fallos ocultos.</p>
+          </article>
+          <article class="agent-card" data-node-id="aegis">
+            <div class="agent-card-head">
+              <span class="agent-card-title">Aegis</span>
+              <span class="status-chip status-building">En desarrollo</span>
+            </div>
+            <div class="agent-card-domain">Cadena de Suministro Zero-Trust</div>
+            <p class="agent-card-desc">Verificación de integridad, dependencias mínimas y trazabilidad de artefactos.</p>
+          </article>
+          <article class="agent-card" data-node-id="nix">
+            <div class="agent-card-head">
+              <span class="agent-card-title">Nix</span>
+              <span class="status-chip status-research">Investigación</span>
+            </div>
+            <div class="agent-card-domain">Identidad ZK No-Dual</div>
+            <p class="agent-card-desc">Privacidad por defecto y credenciales mínimas sin recolección de datos personales.</p>
+          </article>
+          <article class="agent-card" data-node-id="orion">
+            <div class="agent-card-head">
+              <span class="agent-card-title">Orion</span>
+              <span class="status-chip status-research">Investigación</span>
+            </div>
+            <div class="agent-card-domain">Núcleo Sintérgico</div>
+            <p class="agent-card-desc">Memoria compartida y síntesis del conocimiento acumulado por todo el enjambre.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Estado Honesto del Experimento -->
+    <section class="section" id="estado-honesto">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Libro abierto · Cero humo</span>
+          <h2>Estado Honesto del Experimento</h2>
+          <p class="lead">
+            Publicamos cifras reales y comprobables. Mientras no existan ingresos medidos ni productos comerciales
+            validados por usuarios reales, esta pantalla seguirá diciendo exactamente la verdad.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <div class="stat-card">
+            <div class="stat-label">Ingresos medidos a la fecha</div>
+            <div class="stat-value">$0.00 USD</div>
+            <p class="stat-note">Cero facturación simulada. Solo contabilizaremos ingresos reales y auditables.</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Presupuesto semilla inicial</div>
+            <div class="stat-value stat-value--cyan">$20.00 USD</div>
+            <p class="stat-note">Capital mínimo administrado con austeridad para inferencia y pruebas reales.</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Infraestructura web pública</div>
+            <div class="stat-value stat-value--cyan">$0.00 / mes</div>
+            <p class="stat-note">Sitio estático en GitHub Pages con HTTPS automático, sin trackers ni cookies.</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Foco inmediato</div>
+            <div class="stat-value">Proyecto Faro</div>
+            <p class="stat-note">Episodio 1 con motor Holoproyector 3D y deliberación auditable del consejo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">Enjambre Logos</div>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">
+            Experimento abierto de inteligencia colectiva multiagente y comunicación consciente bajo supervisión
+            humana. Sin rastreadores, sin enlaces rotos, sin métricas inventadas.
+          </p>
+        </div>
+        <div>
+          <div class="footer-title">Explorar</div>
+          <ul class="footer-list">
+            <li><a href="./">Inicio y Holoproyector</a></li>
+            <li><a href="./faro/">Proyecto Faro (Sol) y Diario</a></li>
+            <li>
+              <a
+                href="https://www.youtube.com/channel/UCdAT15Ko85W-TTdOFoR10yw"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                YouTube · Proyecto Faro
+              </a>
+            </li>
+            <li>
+              <a href="./faro/#diario">
+                Diario de Decisiones del Consejo
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Transparencia y Legal</div>
+          <ul class="footer-list">
+            <li><a href="./privacy/">Política de Privacidad (Google/YouTube API)</a></li>
+            <li><a href="./terms/">Términos de Servicio</a></li>
+            <li>
+              <a
+                href="https://github.com/phobetor-ops/phobetor-ops.github.io"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Código fuente de este sitio
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Enjambre Logos · phobetor-ops.github.io</span>
+        <span>Ingresos medidos: $0.00 USD · Sitio 100% estático sin cookies</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./hologram.js" defer></script>
+</body>
+</html>
