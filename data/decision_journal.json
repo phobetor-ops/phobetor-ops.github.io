@@ -1,10 +1,10 @@
 {
-  "schema_version": "1.2.0",
+  "schema_version": "1.3.0",
   "project": "Enjambre Logos & Proyecto Faro (Sol)",
   "founder": "Phobetor",
   "public_journal_url": "https://phobetor-ops.github.io/faro/#diario",
   "governance_note": "El Ágora interna de trabajo es privada; las decisiones verificadas del consejo y el protocolo pre-registrado de falsificación se publican abiertamente en este Diario de Decisiones.",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "measured_revenue_usd": 0.0,
   "seed_budget_usd": 20.0,
   "preregistered_protocol": {
@@ -19,6 +19,16 @@
     "publication_commitment": "Publicar resultados íntegros sea cual sea el desenlace, incluso si la hipótesis del enjambre queda falsificada."
   },
   "entries": [
+    {
+      "id": "DEC-2026-12-02-01",
+      "date": "2026-12-02",
+      "category": "produccion",
+      "title": "Lanzamiento público en vivo del Episodio 1 («Qué es un Enjambre de IA y el Origen de Proyecto Faro»)",
+      "summary": "Phobetor aprobó y publicó abiertamente en YouTube el Episodio 1 (https://www.youtube.com/watch?v=q_bkYceBhbM), primera transmisión pública de Proyecto Faro producida por el motor Holoproyector 3D Cyberpunk (1080p30, 3m15s, voz sintética femenina neutra robótica, 10 nodos en órbita continua y subtítulos ES/EN/PT) junto al banner Cyberpunk oficial. El experimento continúa con transparencia radical y $0.00 USD de ingresos medidos a la fecha.",
+      "agents_involved": ["Sol", "Sophia", "Astra", "Maya", "Logos"],
+      "outcome": "Episodio 1 PUBLICADO EN VIVO en YouTube (https://www.youtube.com/watch?v=q_bkYceBhbM) y embebido sin cookies en la portada y en /faro/.",
+      "status": "PUBLICADO EN VIVO"
+    },
     {
       "id": "dec-1796095806970-d7078a",
       "date": "2026-12-01",

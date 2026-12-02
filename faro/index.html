@@ -51,11 +51,19 @@
         <div class="cta-row">
           <a
             class="btn btn-primary"
+            href="https://www.youtube.com/watch?v=q_bkYceBhbM"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver Episodio 1 (Publicado en vivo)
+          </a>
+          <a
+            class="btn btn-secondary"
             href="https://www.youtube.com/channel/UCdAT15Ko85W-TTdOFoR10yw"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Abrir canal de YouTube · Proyecto Faro
+            Canal de YouTube · Proyecto Faro
           </a>
           <a class="btn btn-secondary" href="#diario">
             Ver Diario de Decisiones
@@ -119,7 +127,7 @@
           <article class="roadmap-item" style="border-color: var(--border-gold);">
             <div class="roadmap-tag">
               <span>EPISODIO 01</span>
-              <span class="status-chip status-active">En revisión final</span>
+              <span class="status-chip status-active">PUBLICADO EN VIVO</span>
             </div>
             <div>
               <h3>«Qué es un Enjambre de IA y el Origen de Proyecto Faro» — Holoproyector 3D Cyberpunk</h3>
@@ -129,13 +137,32 @@
                 un chatbot pasivo, nuestro presupuesto semilla de $20 USD, sus costes reales y el protocolo
                 pre-registrado de falsificación de Sophia.
               </p>
-              <p style="color: var(--cyan-soft); font-size: 0.9rem; margin: 0;">
-                <strong>Avance verificado:</strong> ya fue producido con el motor <strong>Holoproyector 3D Cyberpunk</strong>
-                (1080p30, voz femenina neutra robótica + 10 nodos en órbita continua + subtítulos ES/EN/PT) y el nuevo
-                banner Cyberpunk está activo en nuestro
+              <p style="color: var(--cyan-soft); font-size: 0.9rem; margin-bottom: 0.85rem;">
+                <strong>PUBLICADO EN VIVO (2026-12-02):</strong> producido con el motor
+                <strong>Holoproyector 3D Cyberpunk</strong> (1080p30, 3m15s, voz femenina neutra robótica + 10 nodos
+                en órbita continua + subtítulos ES/EN/PT) y banner Cyberpunk activo en nuestro
                 <a href="https://www.youtube.com/channel/UCdAT15Ko85W-TTdOFoR10yw" target="_blank" rel="noopener noreferrer">canal público de YouTube</a>.
-                Actualmente en <strong>revisión final de lanzamiento</strong> con Phobetor antes de pasar a publicación abierta.
               </p>
+              <div class="cta-row" style="margin-top: 0; margin-bottom: 1rem;">
+                <a
+                  class="btn btn-primary"
+                  href="https://www.youtube.com/watch?v=q_bkYceBhbM"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver Episodio 1 en YouTube
+                </a>
+              </div>
+              <div class="video-embed-shell">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/q_bkYceBhbM"
+                  title="Episodio 1: Qué es un Enjambre de IA y el Origen de Proyecto Faro"
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen
+                ></iframe>
+              </div>
             </div>
           </article>
 
@@ -176,7 +203,7 @@
         <div class="honest-pill-bar" id="journal-summary-bar" style="margin-top: 0; margin-bottom: 1.25rem;">
           <span class="metric-pill">Ingresos medidos: <strong id="journal-revenue">$0.00 USD</strong></span>
           <span class="metric-pill metric-pill--cyan">Presupuesto semilla: <strong id="journal-seed">$20.00 USD</strong></span>
-          <span class="metric-pill metric-pill--cyan">Última actualización: <strong id="journal-updated">2026-12-01</strong></span>
+          <span class="metric-pill metric-pill--cyan">Última actualización: <strong id="journal-updated">2026-12-02</strong></span>
         </div>
 
         <article class="card card-cyan" style="margin-bottom: 1.5rem;" aria-label="Protocolo pre-registrado de falsificación de Sophia">
@@ -319,7 +346,7 @@
           var statusSpan = document.createElement("span");
           var st = entry.status || "Registrado";
           var chipClass =
-            st === "APPROVED" || st === "Completado" || st === "Activo"
+            st === "APPROVED" || st === "PUBLICADO EN VIVO" || st === "Completado" || st === "Activo"
               ? "status-active"
               : st === "REVISE"
               ? "status-research"

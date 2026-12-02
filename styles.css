@@ -776,6 +776,51 @@ h3 {
   gap: 0.4rem;
 }
 
+/* Privacy-enhanced YouTube Embed (youtube-nocookie.com) */
+.video-embed-shell {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-glow);
+  background: #040812;
+  box-shadow: 0 0 32px rgba(0, 229, 255, 0.14);
+  margin-top: 1rem;
+}
+
+.video-embed-shell iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.episode-featured-card {
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  border: 1px solid var(--border-glow);
+  background:
+    radial-gradient(circle at 85% 15%, rgba(0, 229, 255, 0.1), transparent 55%),
+    linear-gradient(155deg, rgba(10, 18, 32, 0.94), rgba(5, 10, 20, 0.96));
+  box-shadow: var(--shadow-holo);
+}
+
+.episode-featured-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.25fr);
+  gap: 1.75rem;
+  align-items: center;
+}
+
+@media (max-width: 900px) {
+  .episode-featured-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .journal-controls {
   display: flex;
   flex-wrap: wrap;
