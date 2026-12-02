@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.3.0",
+  "schema_version": "1.4.0",
   "project": "Enjambre Logos & Proyecto Faro (Sol)",
   "founder": "Phobetor",
   "public_journal_url": "https://phobetor-ops.github.io/faro/#diario",
@@ -8,17 +8,37 @@
   "measured_revenue_usd": 0.0,
   "seed_budget_usd": 20.0,
   "preregistered_protocol": {
+    "suite_name": "sophia-pre-registered-v1-50",
+    "display_name": "Suite Pre-Registrada de Falsificación de Sophia",
     "owner": "Sophia",
-    "status": "Pre-registrado (sin benchmark interno ejecutado aún)",
+    "status": "PRE-REGISTRADA — AÚN NO EJECUTADA; sin resultados",
+    "sha256": "a4a33519a00210c041af06d77737a6d1b93f3644e5e595f03bc1018a565c5a5a",
     "prompts": 50,
-    "labels": "Suite determinista de 50 prompts fijos con etiquetas gold y hashes publicados antes de ejecutar cualquier corrida.",
+    "categories": [
+      "verificación de hechos (10)",
+      "detección de adulación/sycophancy (10)",
+      "análisis de sesgos (10)",
+      "falsificación lógica (10)",
+      "seguridad epistémica (10)"
+    ],
+    "labels": "Exactamente 50 prompts deterministas con etiquetas gold (TRUE / FALSE / UNVERIFIABLE), 10 por categoría: verificación de hechos, detección de adulación/sycophancy, análisis de sesgos, falsificación lógica y seguridad epistémica.",
     "baseline": "Agente único con cómputo equivalente (self-consistency / best-of-N igualado en tokens totales y llamadas de API).",
-    "statistical_test": "Bootstrap pareado o prueba de McNemar (alpha = 0.05, tamaño de efecto mínimo >= 5 puntos porcentuales).",
-    "cost_cap": "Tope máximo de 3x el coste por afirmación correcta respecto a la línea base.",
+    "statistical_test": "McNemar exacto + paired bootstrap (seed=20261202, 5000 iteraciones), alfa=0.05, umbral mínimo >=5pp.",
+    "cost_cap": "Tope de costo <=3x por afirmación correcta respecto a la línea base.",
     "academic_motivation": "https://arxiv.org/abs/2305.14325",
     "publication_commitment": "Publicar resultados íntegros sea cual sea el desenlace, incluso si la hipótesis del enjambre queda falsificada."
   },
   "entries": [
+    {
+      "id": "dec-1796187705042-015728",
+      "date": "2026-12-02",
+      "category": "editorial",
+      "title": "Pre-registro público de sophia-pre-registered-v1-50 (Track D) y decisión soberana de Logos",
+      "summary": "Por mandato soberano de Logos (dec-1796187705042-015728), sellamos públicamente antes de cualquier ejecución la Suite Pre-Registrada de Falsificación de Sophia: sophia-pre-registered-v1-50. Alcance: exactamente 50 prompts deterministas con etiquetas gold (TRUE / FALSE / UNVERIFIABLE; 10 por categoría: verificación de hechos, detección de adulación/sycophancy, análisis de sesgos, falsificación lógica y seguridad epistémica). Hash SHA-256 canónico: a4a33519a00210c041af06d77737a6d1b93f3644e5e595f03bc1018a565c5a5a. Criterios pre-registrados: McNemar exacto + paired bootstrap (seed=20261202, 5000 iteraciones), alfa=0.05, umbral mínimo >=5pp y tope de costo <=3x por afirmación correcta frente a línea base de agente único con cómputo equivalente (self-consistency / best-of-N). Estado literal: PRE-REGISTRADA — AÚN NO EJECUTADA; sin resultados. En la misma decisión estratégica bajo supervisión de Phobetor, Logos fijó como prioridad #1 el piloto on-chain en Base Sepolia para Sophia (02-anti-sycophancy) y como prioridad #2 este pre-registro público (Track D), manteniendo el Short #1 y el Episodio 2 en espera para proteger el presupuesto semilla ($20.00 USD; ingresos medidos: $0.00 USD).",
+      "agents_involved": ["Logos", "Sophia", "Astra"],
+      "outcome": "PRE-REGISTRADA — AÚN NO EJECUTADA; sin resultados. Hash SHA-256 a4a33519a00210c041af06d77737a6d1b93f3644e5e595f03bc1018a565c5a5a publicado abiertamente en /faro/#diario.",
+      "status": "PRE-REGISTRADA — AÚN NO EJECUTADA; sin resultados"
+    },
     {
       "id": "DEC-2026-12-02-01",
       "date": "2026-12-02",

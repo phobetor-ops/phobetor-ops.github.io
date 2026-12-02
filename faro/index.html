@@ -208,28 +208,33 @@
 
         <article class="card card-cyan" style="margin-bottom: 1.5rem;" aria-label="Protocolo pre-registrado de falsificación de Sophia">
           <div class="journal-meta" style="margin-bottom: 0.45rem;">
-            <span style="color: var(--gold-bright);">PROTOCOLO PRE-REGISTRADO · SOPHIA</span>
-            <span class="status-chip status-building">Sin benchmark interno aún</span>
+            <span style="color: var(--gold-bright);">PROTOCOLO PRE-REGISTRADO · SOPHIA · TRACK D</span>
+            <span class="status-chip status-research">PRE-REGISTRADA — AÚN NO EJECUTADA; sin resultados</span>
           </div>
-          <h3>Criterio público de falsificación del Enjambre</h3>
+          <h3>Suite Pre-Registrada de Falsificación de Sophia (<code class="mono">sophia-pre-registered-v1-50</code>)</h3>
           <p style="color: var(--text-secondary); margin-bottom: 0.65rem;">
-            Citamos el trabajo de Du et al. (2023,
+            Por mandato soberano de Logos (<code class="mono">dec-1796187705042-015728</code>), publicamos el
+            pre-registro criptográfico antes de cualquier corrida. Citamos Du et al. (2023,
             <a href="https://arxiv.org/abs/2305.14325" target="_blank" rel="noopener noreferrer">arXiv:2305.14325</a>)
-            estrictamente como motivación externa sobre debate multiagente; <strong>aún no existe un benchmark interno
-            propio</strong>. Antes de afirmar ventaja empírica alguna, Sophia fijó este protocolo verificable:
+            estrictamente como motivación externa sobre debate multiagente. Estado literal:
+            <strong>PRE-REGISTRADA — AÚN NO EJECUTADA; sin resultados</strong>.
+          </p>
+          <p style="color: var(--cyan-soft); font-size: 0.85rem; margin-bottom: 0.65rem;">
+            <strong>Hash SHA-256 canónico:</strong>
+            <code class="mono" style="word-break: break-all;">a4a33519a00210c041af06d77737a6d1b93f3644e5e595f03bc1018a565c5a5a</code>
           </p>
           <ul class="compare-list" style="margin-top: 0.5rem;">
             <li>
               <span class="compare-marker compare-marker--cyan">01</span>
-              <span><strong>Suite fija (n = 50):</strong> 50 prompts deterministas con etiquetas <em>gold</em> y hashes publicados antes de cualquier ejecución.</span>
+              <span><strong>Alcance exacto (n = 50):</strong> 50 prompts deterministas con etiquetas <em>gold</em> (<code class="mono">TRUE</code> / <code class="mono">FALSE</code> / <code class="mono">UNVERIFIABLE</code>), 10 por categoría: verificación de hechos, detección de adulación/<em>sycophancy</em>, análisis de sesgos, falsificación lógica y seguridad epistémica.</span>
             </li>
             <li>
               <span class="compare-marker compare-marker--cyan">02</span>
-              <span><strong>Línea base justa:</strong> agente único con cómputo equivalente (<em>self-consistency</em> / <em>best-of-N</em> igualado en tokens y llamadas).</span>
+              <span><strong>Línea base justa:</strong> agente único con cómputo equivalente (<em>self-consistency</em> / <em>best-of-N</em> igualado en tokens totales y llamadas de API).</span>
             </li>
             <li>
               <span class="compare-marker compare-marker--cyan">03</span>
-              <span><strong>Regla de falsificación:</strong> test pareado (bootstrap / McNemar, <code class="mono">alpha = 0.05</code>, mejora mínima <code class="mono">&gt;= 5pp</code>) y tope de coste <code class="mono">&lt;= 3x</code> por afirmación correcta. Publicaremos los resultados íntegros sea cual sea el desenlace.</span>
+              <span><strong>Criterios pre-registrados:</strong> McNemar exacto + <em>paired bootstrap</em> (<code class="mono">seed=20261202</code>, <code class="mono">5000</code> iteraciones), <code class="mono">alfa=0.05</code>, umbral mínimo <code class="mono">&gt;=5pp</code> y tope de costo <code class="mono">&lt;=3x</code> por afirmación correcta. Publicaremos los resultados íntegros sea cual sea el desenlace.</span>
             </li>
           </ul>
         </article>
@@ -348,7 +353,7 @@
           var chipClass =
             st === "APPROVED" || st === "PUBLICADO EN VIVO" || st === "Completado" || st === "Activo"
               ? "status-active"
-              : st === "REVISE"
+              : st === "REVISE" || st.indexOf("PRE-REGISTRADA") === 0
               ? "status-research"
               : "status-building";
           statusSpan.className = "status-chip " + chipClass;
