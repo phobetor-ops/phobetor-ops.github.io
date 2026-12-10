@@ -114,11 +114,11 @@
       angleOffset: 1.884,
       elevation: -0.22,
       color: "#fb7185",
-      status: "En desarrollo",
-      statusClass: "status-building",
+      status: "RELEASE v0.1.0",
+      statusClass: "status-active",
       mission:
         "Inspecciona repositorios, secretos expuestos, permisos excesivos y automatismos ocultos para evitar vulnerabilidades silenciosas dentro del propio ecosistema.",
-      honestNote: "Aplica revisiones estáticas y reglas de higiene de código en el taller."
+      honestNote: "Kage Gate v0.1.0 publicado en github.com/phobetor-ops/kage-gate (Apache-2.0, fail-closed)."
     },
     {
       id: "aegis",
